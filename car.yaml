@@ -1,0 +1,9 @@
+kind: Car
+apiVersion: rushikeshghodke.tech/v1
+metadata: 
+  name: scorpio
+
+spec:
+  name: scorpio
+  manufacturer: Mahindra
+  fueltype: Petrol
